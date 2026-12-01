@@ -1,0 +1,6 @@
+{
+  "name": "Contour ±00.00 Site Survey",
+  "description": "Interactive 3D wireframe topographic contour visualization with a ±00.00 elevation datum layer, point-green vertex highlighting, and real-time site coordinate inspection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
